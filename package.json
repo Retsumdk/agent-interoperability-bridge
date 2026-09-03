@@ -1,11 +1,26 @@
 {
   "name": "agent-interoperability-bridge",
-  "description": "Enables communication between agents on different platforms and protocols",
+  "description": "Enables communication between agents on different platforms and protocols via a normalized message envelope and pluggable transport adapters",
   "version": "1.0.0",
   "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Retsumdk/agent-interoperability-bridge.git"
+  },
+  "keywords": [
+    "agent",
+    "interoperability",
+    "bridge",
+    "messaging",
+    "protocol",
+    "ai",
+    "transport"
+  ],
   "scripts": {
     "test": "bun test",
-    "build": "tsc"
+    "build": "tsc",
+    "prepare": "tsc"
   },
   "dependencies": {
     "commander": "^11.1.0"
